@@ -1,0 +1,20 @@
+.ideas-list {
+    list-style-type: hearts;
+    list-style-position: inside;
+}
+
+.ideas-list li {
+    margin-bottom: 0.75rem;
+    word-break: break-word;
+}
+
+.error {
+    color: var(--error-color);
+}
+
+/* Custom counter style for the list items using https://caniuse.com/?search=counter-style */
+@counter-style hearts {
+    system: fixed;
+    symbols: ❤️ 🩷 🧡 💛 💚 💙 🩵 💜 💖 💝;
+    suffix: " ";
+}
